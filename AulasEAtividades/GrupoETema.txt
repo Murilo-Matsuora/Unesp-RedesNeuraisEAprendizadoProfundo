@@ -1,0 +1,2 @@
+Grupo: Guilherme Hikio Uekita, Gustavo Henrique de Oliveira Magalhães e Murilo Matsuora
+Tema: Programa que é capaz de detectar o tempo (clima) do ambiente, dada uma filmagem. Por exemplo, saber se está chovendo fraco ou forte, se está ensolarado, se está nevando etc.

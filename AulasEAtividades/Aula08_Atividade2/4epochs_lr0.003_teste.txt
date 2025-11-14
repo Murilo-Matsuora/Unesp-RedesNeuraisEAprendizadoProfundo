@@ -1,0 +1,11 @@
+Bacth Normalization:
+Loss teste: 2.2287
+Acurácia teste: 28.97%
+
+Dropout:
+Loss teste: 1.7557
+Acurácia teste: 25.23%
+
+Sem transferência de aprendizado:
+Loss teste: 1.8021
+Acurácia teste: 32.71%
